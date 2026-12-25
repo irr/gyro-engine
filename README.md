@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B on Gyro Engine (Docker)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 `run.sh` downloads Qwen4-35B-A3B and its vision projector for Gyro Engine, launches the published headless Docker
 image, and waits until the model is loaded with vision and MTP drafting enabled before returning.
 
@@ -133,3 +135,7 @@ To keep the UI and API reachable only from the local machine:
 ```bash
 BIND=127.0.0.1 ./run.sh
 ```
+
+## License
+
+Released under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of [`LICENSE`](LICENSE).
